@@ -1,0 +1,22 @@
+key,source,scope,url,local_file
+aca,文化庁,所在不明一覧の9番と12番・指定書に関する注記,https://www.bunka.go.jp/seisaku/bunkazai/torimodosou/kunishitei/index.html,aca-list.html
+a12,文化庁,12番《素性》の寸法,https://www.bunka.go.jp/seisaku/bunkazai/torimodosou/kunishitei/12.html,aca-12.html
+a9,文化庁,9番《朝忠》の寸法,https://www.bunka.go.jp/seisaku/bunkazai/torimodosou/kunishitei/9.html,aca-9.html
+n12,国指定文化財等データベース,絵画00793《素性》,https://kunishitei.bunka.go.jp/heritage/detail/201/1585,
+n9,国指定文化財等データベース,絵画00304《朝忠》,https://kunishitei.bunka.go.jp/heritage/detail/201/1136,
+y15,文化庁（保存版）,2015年の一覧 6頁,https://web.archive.org/web/20150209034628id_/http://www.bunka.go.jp/ima/press_release/pdf/2015012101.pdf#page=6,aca-2015.pdf
+y16,文化庁,2016年別紙3 1頁,https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/2016051301_besshi03.pdf#page=1,aca-2016.pdf
+y17,文化庁,2017年別紙3 1頁,https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/2017051702_besshi03.pdf#page=1,aca-2017.pdf
+y18,文化庁,2018年の一覧 6–7頁・図1、図2、図5bの出典,https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/__icsFiles/afieldfile/2018/06/06/a1405831_01.pdf#page=6,aca-2018.pdf
+y19,文化庁,2019年の一覧 6–7頁・展覧会前の記録,https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/__icsFiles/afieldfile/2019/07/11/a1418957_01.pdf#page=6,aca-2019.pdf
+kyo,京都国立博物館,特別展の第3章・素性法師の拡大図,https://www.kyohaku.go.jp/old/jp/special/koremade/36kasen_2019.html,kyoto-screen.png
+list,京都国立博物館,出品目録 2頁・40番と59番,https://www.kyohaku.go.jp/old/jp/special/pdf/2019_36kasen_list.pdf#page=2,kyoto-list.pdf
+nich,国立文化財機構,令和元年度年報 190頁・出品総数と図録,https://www.nich.go.jp/wp-content/uploads/2021/03/nenpo2019_2-1-4.pdf#page=53,nich-2019.pdf
+ishi,石川県,《朝忠》と《忠視》の寸法・《朝忠》の写真,https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/kaiga/2.html,ishikawa-screen.png
+book,CiNii Books,展覧会図録の書誌と所蔵館,https://ci.nii.ac.jp/ncid/BB2908202X,
+visit,観覧記（個人）,展示を見た人による40番・59番の描写,https://mimono.hatenablog.jp/entry/884eceb28a3b54e33ac2a3901ad166c7,
+em,e国宝,佐竹本の構成・分割の経緯,https://emuseum.nich.go.jp/detail?content_base_id=100301&content_part_id=001&content_pict_id=001&langId=,
+family,ジャパンサーチ,文化遺産オンラインの「佐竹家伝来」検索,https://jpsearch.go.jp/api/item/search/bunka-default?keyword=%E4%BD%90%E7%AB%B9%E5%AE%B6%E4%BC%9D%E6%9D%A5&size=200,jps-satake-family.json
+version,ジャパンサーチ,文化遺産オンラインの「佐竹本」検索,https://jpsearch.go.jp/api/item/search/bunka-default?keyword=%E4%BD%90%E7%AB%B9%E6%9C%AC&size=200,jps-satake-version.json
+tayori,京都国立博物館,京都国立博物館だより第204号（2019年10–12月）PDF 3頁《素性法師》・5頁 出品確定一覧,https://www.kyohaku.go.jp/jp/learn/assets/home/tayori/tayori204.pdf#page=3,kyoto-tayori-204.pdf
+ishi9,石川県,図5b《朝忠》の写真（県の解説上段）,https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/kaiga/images/2-1.gif,ishikawa-asatada.gif
